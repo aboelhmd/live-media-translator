@@ -155,8 +155,8 @@ class CaptionStabilizerTest {
     @Test
     fun `sound tags are dropped, inline and on their own lines`() {
         snap("[music]\n[alkış]\nMerhaba herkese.\n[müzik]\nBu gün", desc = "Bu gün")
-        snap("ready for [groaning] The box opens. Then", desc = "Then", win = 2, gapMs = 6000)
-        assertEquals(listOf("Merhaba herkese.", "Bu gün", "ready for The box opens."), texts())
+        snap("after that [groaning] the box opens. Then", desc = "Then", win = 2, gapMs = 6000)
+        assertEquals(listOf("Merhaba herkese.", "Bu gün", "after that the box opens."), texts())
     }
 
     @Test

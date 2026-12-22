@@ -79,7 +79,7 @@ Logcat (tag `FMT`) gets the same records as one-line summaries:
 | Does the node expose full text or only the visible lines? | Full scrollback as one string, no `\n` in Russian/English speech (Turkish: `\n` around sound-tag lines, up to 11 lines), not just the visible lines. `contentDescription` of the same node holds the phrase being spoken now. |
 | How many lines / characters are kept before old text scrolls away? | Russian: grows to ~1950-2010 chars; Turkish reached 2747 chars (with tag lines), so the limit is not a fixed char count. Then then whole sentences are dropped from the front (25-80 chars at a time, always ending at ". "). |
 | Does text end with punctuation? (Russian, English, Turkish) | Russian: yes, `.` and `,` and rarely `!`; no `?` at all (questions end with `.`). Capital after `.` is reliable. English: `.` `?` `,` (27 / 11 / 22 in the last 1477 chars), no `!`. Turkish: `.` `?` `,`, sparse (long stretches without any). |
-| Sound tags seen (e.g. [Music]) | None in ru-01. English: `[groaning]`, `[sighs]`, `[panting]`, lower-case in square brackets, inline inside the text and inside the live segment (`[groaning] That help it.`). Turkish: `[music]`, `[müzik]`, `[alkış]` (tags are localized, and both `[music]` and `[müzik]` appear), each **on its own line**. |
+| Sound tags seen (e.g. [Music]) | None in ru-01. English: `[groaning]`, `[sighs]`, `[panting]`, lower-case in square brackets, inline inside the text and inside the live segment. Turkish: `[music]`, `[müzik]`, `[alkış]` (tags are localized, and both `[music]` and `[müzik]` appear), each **on its own line**. |
 
 ### Node tree dump
 

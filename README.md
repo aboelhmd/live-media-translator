@@ -111,9 +111,9 @@ If a system update breaks capture, start there.
 
 The replay tests run on recorded caption logs. Those transcribe other people's
 videos, so they are not in this repository and the tests that need them are
-skipped. To run them, record your own with a debug build (see
-`docs/caption-window-notes.md`) and put them in
-`core/src/test/resources/fixtures/`.
+skipped. Those tests expect the exact recordings (file names and counts), so
+for your own recordings (see `docs/caption-window-notes.md`) add your own
+test cases.
 
 ## Limits
 

@@ -34,8 +34,7 @@ adb logcat -d -s FMT          # every app log uses the tag FMT; -d so it returns
 - Device: Samsung Galaxy S23 Ultra (record its Android / One UI version in
   docs/caption-window-notes.md during Phase 0).
 - First test pair: Russian captions translated to English.
-- Caption languages already downloaded on the phone: English (US), Russian,
-  Turkish. Arabic is not offered as a caption language.
+- Arabic is not offered as a caption language.
 
 ## Workflow
 - One phase at a time, plan mode first. Stop at the phase's "done when"

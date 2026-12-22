@@ -247,7 +247,7 @@ one before it passes.
     with the background alpha capped at 70 % so it does not black out the
     video; while hidden the window takes no touches. Code in `app/overlay/`.
   - Passed on the phone 2026-11-13 (S23 Ultra, Android 17): YouTube in
-    portrait, landscape and fullscreen, and YouTube incognito (screenshots
+    portrait, landscape and fullscreen, and a YouTube private window (screenshots
     blocked, so a secure window; Netflix itself not tried). Dragging and
     per-orientation positions work. Recording session-20261113-211240: Live
     Caption opens a new window on every rotation and the overlay follows it.

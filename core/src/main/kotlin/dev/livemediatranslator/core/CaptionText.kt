@@ -4,7 +4,7 @@ package dev.livemediatranslator.core
  * Caption text normalization shared by the stabilizer and the tests.
  *
  * Live Caption mixes sound tags into the text: inline in English
- * ("ready for [groaning] The box opens.") and as lines of their own in Turkish
+ * ("after that [groaning] the box opens.") and as lines of their own in Turkish
  * ("[alkış]\nMerhaba ..."). Tags are localized, so they are recognized by shape
  * (a short bracketed run), not by word.
  */
