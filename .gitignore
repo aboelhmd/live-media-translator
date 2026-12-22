@@ -1,0 +1,34 @@
+# Gradle / Android
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Signing
+*.jks
+*.keystore
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+.kotlin/
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+
+# Raw device recordings (curated fixtures go to core/src/test/resources/fixtures)
+recordings/
+
+# Caption transcripts of third-party videos, kept local (see README)
+core/src/test/resources/fixtures/*.jsonl
+docs/kickoff-prompt.md

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Media Translator</string>
+    <string name="tile_label">Media Translator</string>
+    <string name="a11y_label">Media Translator caption reader</string>
+    <string name="a11y_description">Reads the text of the system Live Caption window (Android System Intelligence) so it can be translated. It reads no other app and never records audio.</string>
+</resources>
